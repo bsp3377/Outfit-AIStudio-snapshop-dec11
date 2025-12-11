@@ -1,0 +1,35 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center rounded-lg px-4 py-2 text-sm font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none;
+  }
+
+  .btn-primary {
+    @apply bg-violet-600 text-white hover:bg-violet-700 focus:ring-violet-500;
+  }
+
+  .btn-outline {
+    @apply border border-gray-700 bg-transparent hover:bg-white/10 text-gray-300 hover:text-white;
+  }
+
+  .container {
+    @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+}
+
+@layer base {
+  body {
+    font-family: 'Outfit', sans-serif;
+    background-color: #0A0A0A;
+    color: white;
+  }
+}
+
+/* Custom Utilities often connected to "Premium" design */
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
